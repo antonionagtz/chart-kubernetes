@@ -1,0 +1,5 @@
+apiVersion: v2
+name: tallerdanynatera-backend
+description: Backend FastAPI para Taller Dany Natera
+version: 0.1.0
+type: application

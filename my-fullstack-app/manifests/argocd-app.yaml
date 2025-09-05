@@ -1,0 +1,15 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: tallerdanynatera
+spec:
+  project: default
+  source:
+    repoURL: 'https://github.com/tu-usuario/my-fullstack-app'  # ➡️ DÓNDE
+    targetRevision: main                                      # ➡️ QUÉ versión  
+    path: apps/tallerdanynatera                              # ➡️ QUÉ chart
+  destination:
+    server: 'https://kubernetes.default.svc'                 # ➡️ DÓNDE desplegar
+    namespace: tallerdanynatera-dev                          # ➡️ EN QUÉ namespace
+  syncPolicy:
+    automated: {}                                            # ➡️ CÓMO (automáticamente)

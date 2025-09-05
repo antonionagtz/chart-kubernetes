@@ -1,0 +1,7 @@
+replicaCount: 1
+image:
+  repository: ghcr.io/devolveorg/tallerdanynatera-be-dev
+  tag: latest
+service:
+  port: 8000
+  type: ClusterIP

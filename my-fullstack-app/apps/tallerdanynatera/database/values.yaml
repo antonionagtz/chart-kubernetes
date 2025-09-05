@@ -1,0 +1,5 @@
+sqlserver:
+  saPassword: "YourStrongPassword123!"
+  acceptEula: "Y"
+  persistence:
+    size: 10Gi
